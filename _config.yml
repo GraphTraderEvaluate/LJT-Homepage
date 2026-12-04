@@ -20,7 +20,7 @@ repository               : "GraphTraderEvaluate/LJT-Homepage"
 # Site Author
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           :
   name             : "Junteng Liu"
   pronouns         :
   bio              : "First-year Ph.D. candidate at HKUST NLP Group"
